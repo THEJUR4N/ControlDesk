@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.exe
+*.dll
+*.pdb
+*.csv
+QA-*.txt
+*.user
+*.log
+*.zip
